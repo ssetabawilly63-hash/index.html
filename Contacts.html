@@ -1,0 +1,349 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <style>table,th,td  {border:2px solid  rgb(16, 17, 16);}</style>
+<head class="site-header">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOME PAGE</title>
+   
+              <div style="text-align: center;">
+              
+
+</div>
+<style>
+/* Reset */
+* {
+  margin: 0;
+  
+  box-sizing: border-box;
+}
+
+/* General Body Styles */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* ===== HEADER & NAVBAR ===== */
+header {
+  background-color: #004080;
+  padding: 15px 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.navbar {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: black;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.nav-links li {
+  margin-left: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color:white;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+  color: white;
+}
+
+
+
+
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .nav-links li {
+    margin: 10px 0;
+  }
+
+
+}
+    footer {
+      text-align: center;
+      padding: 10px;
+      background-color: #004080;
+      color: white;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f8ff;
+    }
+
+    header {
+      background-color: #004080;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    .slideshow-container {
+      position: relative;
+      max-width: 100%;
+      height: 400px;
+      margin: auto;
+      overflow: hidden;
+    }
+
+    .mySlides {
+      display: none;
+      width: 100%;
+      height: 400px;
+    }
+
+    .mySlides img {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+    }
+
+    .text-overlay {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: rgba(0, 0, 0, 0.5);
+      color: white;
+      font-size: 32px;
+      font-weight: bold;
+      padding: 20px 40px;
+      border-radius: 10px;
+    }
+
+    @keyframes fade {
+      from { opacity: 0.4 }
+      to { opacity: 1 }
+    }
+
+    footer {
+      text-align: center;
+      padding: 10px;
+      background-color: #004080;
+      color: white;
+    }
+  </style>
+</head>
+
+
+
+
+
+
+
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <nav class="navbar">
+      <div class="logo"> </div>
+     
+      <ul class="nav-links">
+        <img src="badge.jpg" width="100px" height="80px">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="About.html">About</a></li>
+        <li><a href="Services.html">Services</a></li>
+        <li><a href="Contacts.html">Contacts</a></li>
+      </ul>
+    </nav>
+  </header>
+  <body>
+
+  
+
+  <div class="slideshow-container">
+    <div class="mySlides fade">
+      <img src="4to6.jpg" alt="School Photo 1">
+    </div>
+    <div class="mySlides fade">
+      <img src="4to9.jpg" alt="School Photo 2">
+    </div>
+    <div class="mySlides fade">
+      <img src="4to11.jpg" alt="School Photo 3">
+    </div>
+
+    <div class="text-overlay">Welcome to Mirembe Secondary School</div>
+  </div>
+
+  
+
+  <script>
+    let slideIndex = 0;
+    showSlides();
+
+    function showSlides() {
+      let slides = document.getElementsByClassName("mySlides");
+      for (let i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+      }
+      slideIndex++;
+      if (slideIndex > slides.length) { slideIndex = 1 }
+      slides[slideIndex - 1].style.display = "block";
+      setTimeout(showSlides, 3000); // Change image every 3 seconds
+    }
+  </script>
+
+
+<style>
+   
+    .contact-container {
+      background: #ffffff;
+      width: 90%;
+      max-width: 450px;
+      padding: 30px 40px;
+      border-radius: 15px;
+      box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+    }
+
+    .contact-container h2 {
+      text-align: center;
+      color: #0b3954;
+      margin-bottom: 20px;
+    }
+
+    .contact-container label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 600;
+      color: #333;
+    }
+
+    .contact-container input,
+    .contact-container select,
+    .contact-container textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 15px;
+      transition: border 0.3s ease;
+    }
+
+    .contact-container input:focus,
+    .contact-container select:focus,
+    .contact-container textarea:focus {
+      border-color: #007bff;
+      outline: none;
+    }
+
+    .contact-container textarea {
+      resize: none;
+      height: 100px;
+    }
+
+    .send-btn {
+      width: 100%;
+      background: #007bff;
+      color: #fff;
+      border: none;
+      padding: 12px;
+      font-size: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .send-btn:hover {
+      background: #0056b3;
+    }
+  </style>
+  <div class="contact-container">
+    <h2>Contact Us</h2>
+    <form>
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" placeholder="Enter your name" required />
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" placeholder="Enter your email" required />
+
+      <label for="contact">Contact Number:</label>
+      <input type="tel" id="contact" placeholder="Enter your contact number" required />
+
+      <label for="gender">Gender:</label>
+      <select id="gender" required>
+        <option value="">-- Select Gender --</option>
+        <option>Male</option>
+        <option>Female</option>
+        <option>Other</option>
+      </select>
+
+      <label for="message">Message:</label>
+      <textarea id="message" placeholder="Write your message here..." required></textarea>
+
+      <button type="submit" class="send-btn">Send Message</button>
+    </form>
+  </div>
+
+  
+<P style="text-align: center; font-style: oblique; font-size: larger; color: #007bff;">
+<a href="Admission.html">APPLY NOW</a>
+</P>
+</body>
+<footer>
+ 
+        <h2 style="color:  #f4f4f4;"> Contact us on</h2>
+        +256758646346<br>
+        +256772888003<br>
+        +256702888003<br>
+        <P>P.O Box 23047, KAMPALA</P>
+        <h2>Follow us ons </h2>
+        <a href="https://wa.me/256772888003" target="_blanck">
+            <img src="whatsp.jpg"alt="whatsp" style="width: 40px">
+                <a href="https://wa.me/256772888003" target="_blanck">
+            <img src="utube.jpg"alt="u-tube" style="width: 40px">
+            <a href="https://wa.me/256772888003" target="_blanck">
+            <img src="fb.jpg"alt="facebook" style="width: 50px">
+        </a>
+        </a>
+    </p>
+</div></div></div>
+  <h3  style="color: #3498db;">QUICK LINKS</h3>
+  <a href="index.html"><button>Home</button></a>
+ <a href="About.html"><button>About</button></a>
+ <a href="Services.html"><button>Services</button></a>
+ <a href="Contacts.html"><button>Contacts</button></a>
+</div>
+   <p style="text-align: center;">&COPY 2025 MIREMBE SECONDARY SCHOOL.</p>
+</footer>
+</html>

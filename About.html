@@ -1,0 +1,363 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <style>table,th,td  {border:2px solid  rgb(16, 17, 16);}</style>
+<head class="site-header">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOME PAGE</title>
+   
+              <div style="text-align: center;">
+              
+
+</div>
+<style>
+/* Reset */
+* {
+  margin: 0;
+  
+  box-sizing: border-box;
+}
+
+/* General Body Styles */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #222;
+  line-height: 1.6;
+}
+
+
+
+.navbar {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: black;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.nav-links li {
+  margin-left: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+  color: white;
+}
+
+/* ===== CONTAINERS ===== */
+.container {
+  width: 100%;
+  
+  
+  background-color:bisque;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  text-align: center;
+  margin:0;
+}
+
+
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .nav-links li {
+    margin: 10px 0;
+  }
+
+  .container {
+    width: 95%;
+  }
+}
+    footer {
+      text-align: center;
+      padding: 10px;
+      background-color: #004080;
+      color: white;
+    }
+
+</style>
+</div>
+</head>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <nav class="navbar">
+      <div class="logo"> </div>
+     
+      <ul class="nav-links">
+        <img src="badge.jpg" width="100px" height="80px">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="About.html">About</a></li>
+        <li><a href="Services.html">Services</a></li>
+        <li><a href="Contacts.html">Contacts</a></li>
+      </ul>
+    </nav>
+  </header>
+<style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f8ff;
+    }
+
+    header {
+      background-color: #004080;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    .slideshow-container {
+      position: relative;
+      max-width: 100%;
+      height: 400px;
+      margin: auto;
+      overflow: hidden;
+    }
+
+    .mySlides {
+      display: none;
+      width: 100%;
+      height: 400px;
+    }
+
+    .mySlides img {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+    }
+
+    .text-overlay {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: rgba(0, 0, 0, 0.5);
+      color: white;
+      font-size: 32px;
+      font-weight: bold;
+      padding: 20px 40px;
+      border-radius: 10px;
+    }
+   button:hover {
+                    background-color: green;
+                   }
+                   
+    @keyframes fade {
+      from { opacity: 0.4 }
+      to { opacity: 1 }
+    }
+  
+  
+  </style>
+</head>
+
+
+<body>
+
+  
+
+  <div class="slideshow-container">
+    <div class="mySlides fade">
+      <img src="4to0.jpg" alt="School Photo 1">
+    </div>
+    <div class="mySlides fade">
+      <img src="4to10.jpg" alt="School Photo 2">
+    </div>
+    <div class="mySlides fade">
+      <img src="s6.jpg" alt="School Photo 3">
+    </div>
+
+    <div class="text-overlay">Welcome to Mirembe Secondary School</div>
+  </div>
+
+  <script>
+    let slideIndex = 0;
+    showSlides();
+
+    function showSlides() {
+      let slides = document.getElementsByClassName("mySlides");
+      for (let i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+      }
+      slideIndex++;
+      if (slideIndex > slides.length) { slideIndex = 1 }
+      slides[slideIndex - 1].style.display = "block";
+      setTimeout(showSlides, 3000); // Change image every 3 seconds
+    }
+  </script>
+  
+<style>
+
+    .container{
+width: 100%;
+background-color: bisque;
+text-align: center;
+margin: auto;
+margin: 0%;
+
+    }
+    .container h2{
+color: #004080;
+font-size: large;
+
+    }
+    .container h3{
+      color:#004080 ;
+    }
+       
+                   button:hover {
+                    background-color: green;
+                   }
+                   
+
+ </style>
+<div class="container">
+
+  <h2> SCHOOL BACKGROUND </h2>
+  <p> Mirembe secondary school was started in the year 2015 as a privetely owned school by DR KAMOGA GERALD.
+    It is registered by the ministry of education and sports.
+  </p>
+</div>
+
+  <div class="container">
+<h2>OUR MISSION</h2>
+<p>
+  <div class="container">
+  "To empower learners with skills knowledge and values neccessary, to succeed in an ever
+     changing world through a competency based education that foster critical thinking, creativity and 
+     collaborative problem solving."</div></p>
+<h2>OUR VISION</h2>
+<p>
+  <div class="container">
+  Mirembe secondary school envisions a community of confident, adaptable and innovative learners, 
+  equipped with 21st century skills to thrive in a global society and inspired to make a positive 
+  impact through life long learning and services."</div></p>
+<h2>
+OUR MOTTO
+</h2>
+<div class="container">
+<P>knowledge for a purpose</P>
+</div>
+<div class="container">
+  <h2>THE OBJECTIVES</h2>
+
+ <p>
+  <div class="container">
+   To provide basic skills to children in the society.<br>
+  To provide quality educationTo promote moral and spiritual values.<br>
+  To develop talents and creativity.<br>
+  To enhance critical thinking and problem solving.<br>
+  To prepare learners for future careers.<br></div></p>
+
+ </div>
+ <div class="container">
+  <h3>THE HEADTEACHER'S MESSAGE</h3>
+  <img src="hd t.jpg" width="350px">
+  <p>
+    <div class="container">
+It gives me great pleasure to welcome you to MIREMBE SECONDARY SCHOOL_a place 
+where excellence, discipline and character development go hand in hand. At Mirembe, 
+we believe that education is more than just classroom learning.It is about nuturing the mind, body, 
+and spirit of every learner to prepare them for life beyond school.
+We aim to bring out the best in every student by helping them discover their talents,
+develop critical thinking skills and grow into responsible citizens who can make a positive difference in the world.
+ Together, we can build a strong foundation for our learners success. I encourage you to explore our website to learn more about our programs,activities,
+ and achievements.
+ Thank you for being part of Mirembe Secondary School farmily.
+ </div>
+  </p>
+
+ </div>
+ <div class="container">
+  <h3>DIRECTOR'S MESSAGE</h3>
+  <img src="dyk.jpg" width="300px">
+  <P>
+    <div class="container" >
+    It is with great pride and joy that i welcome you to Mirembe Secondary School, a center of academic excellence
+    and moral guidance. Our vision has always been to provide a holistic education that shapees students
+    not only intellectually but also socially and spiritually.
+     We continue to invest in modern learning facilities, committed staff, and programs that promote innovation
+     leadership, and  community service.
+     To our parents, thank you for trusting us with your children's future.To our students, remember that 
+     success comes through hard work,discipline, and faith. Together, we shall continue to make 
+     Mirembe Secondary School a beacon of excellence.
+     </div>
+  </P>
+ </div>
+  </body>
+  
+<P style="text-align: center; font-style: oblique; font-size: larger; color: #007bff;">
+<a href="Admission.html">APPLY NOW</a>
+</P>
+  <footer>
+        
+         <h2 style="color: #f0f8ff;">CONTACT US ON</h2>
+        +256758646346<br>
+        +256772888003<br>
+        +256702888003<br>
+        <P>P.O Box 23047, KAMPALA</P>
+        <h3 style="color: white;">Located in<br> Kitengeesa village in Kibinge Sub county of Bukomansibi district</h3>
+        <h2 style="color: #f4f4f4;">Follow us ons </h2>
+        <a href="https://wa.me/256772888003" target="_blanck">
+            <img src="whatsp.jpg"alt="whatsp" style="width: 40px">
+                <a href="https://wa.me/256772888003" target="_blanck">
+            <img src="utube.jpg"alt="u-tube" style="width: 40px">
+            <a href="https://wa.me/256772888003" target="_blanck">
+            <img src="fb.jpg"alt="facebook" style="width: 50px">
+        </a>
+        </a>
+    </p>
+
+
+  <h3  style="color: #3498db; text-align: center;">QUICK LINKS</h3>
+ <h1 style="text-align: center;"><a href="index.html"><button>Home</button></a>
+ <a href="About.html"><button>About</button></a>
+ <a href="Services.html"><button>Services</button></a>
+ <a href="Contacts.html"><button>Contacts</button></a></h1>
+
+   <p style="text-align: center;">&COPY 2025 MIREMBE SECONDARY SCHOOL.</p>
+</div>
+</footer>
+</div></div>
+  </html>
